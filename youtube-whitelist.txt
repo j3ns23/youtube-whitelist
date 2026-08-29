@@ -2,3 +2,4 @@
 @@||googlevideo.com^
 @@||ytimg.com^
 @@||youtubei.googleapis.com^
+@@||pokerstars.de^
